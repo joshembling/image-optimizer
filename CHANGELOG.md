@@ -2,6 +2,15 @@
 
 All notable changes to `image-optimizer` will be documented in this file.
 
+## v1.6.5 - 2026-12-14
+
+### What's Changed
+
+* Bump aglipanci/laravel-pint-action from 2.3.0 to 2.3.1 by @dependabot\[bot\] in https://github.com/joshembling/image-optimizer/pull/62
+* Bump aglipanci/laravel-pint-action from 2.3.1 to 2.6 by @dependabot\[bot\] in https://github.com/joshembling/image-optimizer/pull/63
+
+**Full Changelog**: https://github.com/joshembling/image-optimizer/compare/v1.6.4...v1.6.5
+
 ## v1.6.4 - 2025-10-19
 
 ### What's Changed
